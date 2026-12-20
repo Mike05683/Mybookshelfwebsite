@@ -1,90 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy | Shelf Sync</title>
-    <link rel="icon" type="image/png" href="unnamed.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-logo: #FDF9F1;
-            --brand-primary: #B84D00;
-            --text-main: #3E2723;
-            --text-muted: #6D4C41;
-            --white: #FFFFFF;
-        }
-        body { 
-            background-color: var(--bg-logo); 
-            color: var(--text-main); 
-            font-family: 'Plus Jakarta Sans', sans-serif; 
-            padding: 60px 20px; 
-            line-height: 1.7; 
-            max-width: 800px; 
-            margin: 0 auto; 
-        }
-        .policy-header {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-        .logo {
-            width: 220px;
-            margin-bottom: 30px;
-        }
-        h1 { font-size: 2.5rem; font-weight: 800; color: var(--text-main); margin: 0; }
-        .last-updated { color: var(--text-muted); font-size: 0.9rem; margin-top: 10px; }
-        
-        h2 { color: var(--brand-primary); margin-top: 40px; font-weight: 800; font-size: 1.5rem; }
-        p, li { color: var(--text-muted); font-size: 1.1rem; }
-        strong { color: var(--text-main); }
-        
-        a { color: var(--brand-primary); text-decoration: none; font-weight: 700; }
-        a:hover { text-decoration: underline; }
-        
-        .back-link {
-            display: inline-block;
-            margin-top: 60px;
-            padding: 12px 24px;
-            background: var(--white);
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy — Shelf Sync</title>
+<meta name="description" content="How Shelf Sync handles camera photos, on-device ISBN scans and local CSV library storage on Android.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#fdf9f1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fdf9f1;
+    --surface: #f7efe0;
+    --ink: #3e2723;
+    --muted: #6d4c41;
+    --accent: #b84d00;
+    --line: rgba(62, 39, 35, 0.14);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Instrument Sans", system-ui, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 88px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--ink);
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 32px;
+  }
+  .brand img {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+  }
+  h1 {
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 500;
+    letter-spacing: -0.028em;
+    line-height: 1.1;
+    margin: 0 0 10px;
+  }
+  .updated {
+    font-family: "DM Mono", monospace;
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0 0 36px;
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    margin: 36px 0 12px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+  p, li {
+    font-size: 16px;
+    color: var(--ink);
+  }
+  ul {
+    padding-left: 20px;
+    margin: 12px 0;
+  }
+  li { margin-bottom: 8px; }
+  strong { font-weight: 500; }
+  a { color: var(--accent); text-decoration: none; font-weight: 500; }
+  a:hover { text-decoration: underline; }
+  .summary-box {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 24px 0 32px;
+  }
+  .summary-box p { margin: 0; font-size: 15px; color: var(--muted); }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 18px;
+    margin-top: 40px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #ffffff;
+    color: var(--ink);
+    font-size: 15px;
+  }
+</style>
 </head>
 <body>
-    <div class="policy-header">
-        <a href="index.html"><img src="unnamed.png" alt="Shelf Sync Logo" class="logo"></a>
-        <h1>Privacy Policy</h1>
-        <p class="last-updated">Last updated: April 23, 2026</p>
-    </div>
-    
-    <p><strong>Shelf Sync</strong> ("we", "us", or "our") operates the Shelf Sync mobile application and website at <a href="https://www.shelfsyncapp.co.uk">shelfsyncapp.co.uk</a>. Shelf Sync is a product of Made in Toton Limited, a company registered in England and Wales (Company No. 17167064). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service.</p>
+<main>
+  <a class="brand" href="index.html">
+    <img src="logo.svg" alt="" width="28" height="28">
+    Shelf Sync
+  </a>
 
-    <h2>1. Data Collection</h2>
-    <p>We collect information to provide a better experience for our users. This includes:</p>
-    <ul>
-        <li><strong>Account Information:</strong> When you sign up, we store your email and profile information to sync your library across devices.</li>
-        <li><strong>Library Data:</strong> Titles, authors, and metadata of books you scan or add to your collection are stored in our secure database.</li>
-    </ul>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 20 December 2026</p>
 
-    <h2>2. Camera and Image Processing</h2>
-    <p>Shelf Sync requires access to your device's camera to perform its core functions:</p>
-    <ul>
-        <li><strong>Spine Scanning (AI Vision):</strong> Our Service uses advanced computer vision to identify multiple books from a single photo of a bookshelf. Images used for spine scanning are processed securely and are used solely for the purpose of identifying your books.</li>
-        <li><strong>Barcode Scanning:</strong> To identifies individual books via ISBN barcodes.</li>
-    </ul>
+  <p><strong>Shelf Sync</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) operates the Shelf Sync Android application and the website at <a href="https://www.shelfsyncapp.co.uk">www.shelfsyncapp.co.uk</a>. Shelf Sync is a product of <strong>Made in Toton Limited</strong>, a company registered in England and Wales (Company No. 17167064).</p>
 
-    <h2>3. AI and Third-Party Services</h2>
-    <p>We use industry-leading AI services (including Google Gemini) to provide book identification and metadata enrichment. Your book-related data is processed by these services to generate information and recommendations. No personally identifiable information (PII) is shared with these models beyond what is necessary to process the request.</p>
+  <div class="summary-box">
+    <p><strong>In short:</strong> Shelf Sync requires no user account, contains no ads, stores your scanned book CSV and stock lists locally on your device, and transmits cropped shelf photos only briefly to extract book titles and authors.</p>
+  </div>
 
-    <h2>4. Advertising and Analytics</h2>
-    <p>We may use Google AdMob or similar services to display advertisements. These services may use unique device identifiers to serve ads based on your interests. We use anonymized analytics to improve the performance and reliability of the app.</p>
+  <h2>1. Data Stored Locally on Your Device</h2>
+  <p>Shelf Sync does not require you to create an account, sign in, or provide your name or email address inside the app.</p>
+  <ul>
+    <li><strong>Saved book catalogue:</strong> Titles, authors, ISBNs, and confidence scores you save are written locally to your device as a CSV file (<code>shelfsync_results.csv</code>).</li>
+    <li><strong>Imported stock lists:</strong> Any inventory CSV you import in Stock check is parsed and stored locally on your device (<code>shelfsync_stock.json</code>) so matches persist between sessions.</li>
+    <li><strong>Your control:</strong> You can delete individual rows, clear all saved results inside the app, or remove all local data at any time by uninstalling Shelf Sync.</li>
+  </ul>
 
-    <h2>5. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:support@shelfsyncapp.co.uk">support@shelfsyncapp.co.uk</a>.</p>
-    
-    <a href="index.html" class="back-link">&larr; Back to Home</a>
+  <h2>2. Camera, Photo Library &amp; Ephemeral AI Processing</h2>
+  <p>Shelf Sync requests access to your camera (and optionally your photo library if you import existing bookshelf photos) solely to provide its core scanning features:</p>
+  <ul>
+    <li><strong>Shelf spine scanning:</strong> When you tap <em>Analyze</em>, Shelf Sync crops your photograph on-device to the viewfinder area and transmits the cropped JPEG over encrypted HTTPS to our scanning proxy, which forwards it to our configured AI vision provider (Google Gemini, or OpenAI where enabled) to extract visible titles and authors. Images are processed transiently in memory and are <strong>not stored permanently</strong> on our servers or used to build user profiles.</li>
+    <li><strong>ISBN barcode scanning:</strong> Barcodes (EAN-13, EAN-8, UPC-A) are decoded locally on your device. Only the ISBN digits are sent to public book metadata services (Open Library and Google Books) to retrieve title, author, and publication details.</li>
+    <li><strong>Optional cover fallback:</strong> If you photograph a barcodeless book cover using the <em>No barcode? Read cover</em> button, that single image is transmitted ephemerally through the same encrypted OCR proxy as shelf photos.</li>
+  </ul>
+
+  <h2>3. Fair-Use Quota &amp; Abuse Prevention</h2>
+  <p>To protect our scanning service from automated abuse and keep the app ad-free, Shelf Sync generates a random, app-scoped device identifier stored locally on your phone (this is not an Android Advertising ID and cannot track you across other apps). Together with standard request metadata (such as IP address for rate limiting and Google Play Integrity attestation where enabled), this identifier is used solely to enforce daily scan quotas and prevent abuse.</p>
+
+  <h2>4. No Advertising &amp; No Sale of Personal Data</h2>
+  <p>Shelf Sync contains <strong>no third-party advertisements</strong>, does not integrate Google AdMob, does not collect Android Advertising IDs, and never sells or rents user data to third parties.</p>
+
+  <h2>5. Third-Party Services</h2>
+  <p>Depending on the features you use, requests may interact with the following service providers strictly to deliver app functionality:</p>
+  <ul>
+    <li><strong>Google Gemini API</strong> (and/or <strong>OpenAI API</strong>) &mdash; ephemeral AI vision reading of cropped bookshelf images.</li>
+    <li><strong>Open Library (Internet Archive)</strong> &amp; <strong>Google Books API</strong> &mdash; public ISBN bibliographic metadata lookup.</li>
+    <li><strong>Railway</strong> &mdash; encrypted HTTPS hosting for the Shelf Sync OCR proxy.</li>
+  </ul>
+
+  <h2>6. Children&rsquo;s Privacy</h2>
+  <p>Shelf Sync is a general-audience library and bookshop inventory utility and does not knowingly collect personal information from children under 13.</p>
+
+  <h2>7. Changes &amp; Contact Us</h2>
+  <p>We may update this Privacy Policy if our services change. Any updates will be published at this URL with a revised date. If you have questions or privacy requests, email <a href="mailto:support@shelfsyncapp.co.uk">support@shelfsyncapp.co.uk</a>.</p>
+
+  <a class="back" href="index.html">&larr; Back to Shelf Sync</a>
+</main>
 </body>
 </html>
